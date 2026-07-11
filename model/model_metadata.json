@@ -1,0 +1,38 @@
+{
+  "project_name": "AI for Attrition Risk Prioritization",
+  "dataset": "IBM HR Analytics Employee Attrition",
+  "training_dataset": "/kaggle/input/ibm-hr-analytics-attrition-dataset/WA_Fn-UseC_-HR-Employee-Attrition.csv",
+  "operational_feature_source": "data karyawan.csv",
+  "feature_strategy": "Train with columns available in data karyawan.csv only",
+  "feature_count": 10,
+  "feature_columns": [
+    "Age",
+    "BusinessTravel",
+    "DistanceFromHome",
+    "MonthlyIncome",
+    "OverTime",
+    "JobSatisfaction",
+    "WorkLifeBalance",
+    "StockOptionLevel",
+    "YearsSinceLastPromotion",
+    "NumCompaniesWorked"
+  ],
+  "target": "Attrition",
+  "selected_model": "Random Forest",
+  "train_test_split": "80% train / 20% test",
+  "metrics": {
+    "accuracy": 0.8231292517006803,
+    "precision_resign": 0.4074074074074074,
+    "recall_resign": 0.23404255319148937,
+    "f1_resign": 0.2972972972972973
+  },
+  "risk_threshold": {
+    "high": 0.7,
+    "medium": 0.4,
+    "low": 0.0
+  },
+  "llm_primary": "minimax-m3:cloud",
+  "llm_backup": "minimax-m2.5:cloud",
+  "llm_platform": "Ollama Cloud",
+  "note": "Random Forest dilatih dengan subset fitur yang tersedia pada data karyawan.csv. LLM digunakan untuk explanation dan recommendation. Human review tetap diperlukan."
+}

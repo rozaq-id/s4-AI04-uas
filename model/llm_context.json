@@ -1,0 +1,75 @@
+{
+  "assistant_role": "HR AI Assistant",
+  "task": "Explain attrition prediction and recommend HR retention actions.",
+  "primary_llm": "minimax-m3:cloud",
+  "backup_llm": "minimax-m2.5:cloud",
+  "prediction_model": "Random Forest",
+  "feature_strategy": "operational_feature_subset",
+  "feature_columns": [
+    "Age",
+    "BusinessTravel",
+    "DistanceFromHome",
+    "MonthlyIncome",
+    "OverTime",
+    "JobSatisfaction",
+    "WorkLifeBalance",
+    "StockOptionLevel",
+    "YearsSinceLastPromotion",
+    "NumCompaniesWorked"
+  ],
+  "top_features": [
+    {
+      "feature": "num__MonthlyIncome",
+      "importance": 0.2191549449472157
+    },
+    {
+      "feature": "num__Age",
+      "importance": 0.16547040031368349
+    },
+    {
+      "feature": "num__DistanceFromHome",
+      "importance": 0.11951973313284238
+    },
+    {
+      "feature": "num__NumCompaniesWorked",
+      "importance": 0.08896745729797863
+    },
+    {
+      "feature": "num__StockOptionLevel",
+      "importance": 0.0836210936025496
+    },
+    {
+      "feature": "num__YearsSinceLastPromotion",
+      "importance": 0.07018652704144487
+    },
+    {
+      "feature": "num__JobSatisfaction",
+      "importance": 0.0664628040617595
+    },
+    {
+      "feature": "num__WorkLifeBalance",
+      "importance": 0.04938848018401519
+    },
+    {
+      "feature": "cat__OverTime_Yes",
+      "importance": 0.04342623692608663
+    },
+    {
+      "feature": "cat__OverTime_No",
+      "importance": 0.04116416345919699
+    },
+    {
+      "feature": "cat__BusinessTravel_Travel_Frequently",
+      "importance": 0.025700729926308924
+    },
+    {
+      "feature": "cat__BusinessTravel_Travel_Rarely",
+      "importance": 0.014915116481750144
+    },
+    {
+      "feature": "cat__BusinessTravel_Non-Travel",
+      "importance": 0.012022312625167945
+    }
+  ],
+  "ethical_note": "Prediction result is decision support only, not automatic HR decision."
+}

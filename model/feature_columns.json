@@ -1,0 +1,12 @@
+[
+  "Age",
+  "BusinessTravel",
+  "DistanceFromHome",
+  "MonthlyIncome",
+  "OverTime",
+  "JobSatisfaction",
+  "WorkLifeBalance",
+  "StockOptionLevel",
+  "YearsSinceLastPromotion",
+  "NumCompaniesWorked"
+]
